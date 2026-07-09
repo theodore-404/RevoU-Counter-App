@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevoU Counter App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-[#FFF8F3] flex items-center justify-center">
+    <div
+    class="bg-white rounded-3xl shadow-xl p-8 w-96 border border-pink-100">
+        <h1 class="text-4xl font-bold text-pink-400 text-center">COUNTER APP</h1>
+        <br>
+        <p class="text-gray-500 text-center mt-2">Tukang ngituuunnggg</p>
+        <div class="flex align-center">
+            <button
+            class="w-14 h-14 rounded-full bg-pink-200
+            hover:bg-pink-300
+            hover:scale-105
+            active:scale-95
+            transition-all
+            duration-300"
+            id="minusButton">-
+            </button>
+            <h2
+            class="text-8xl font-bold text-gray-700 text-center my-10"
+            id="counter">0
+            </h2>
+            <button
+            class="w-14 h-14 rounded-full bg-sky-200
+            hover:bg-sky-300
+            hover:scale-105
+            active:scale-95
+            transition-all
+            duration-300"
+            id="plusButton">+
+        </button>
+        </div>
+        <div>
+            <button
+            class="mt-6 w-full py-3 rounded-2xl bg-yellow-100
+            hover:bg-yellow-200
+            hover:scale-105
+            active:scale-95
+            transition-all
+            duration-300"
+            id="resetButton">RESET
+        </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
